@@ -2,65 +2,65 @@
   "app_status": {
     "maintenance_mode": false,
     "maintenance_message": "Server under scheduled maintenance. Please check back later.",
-    "global_playlist_url": "https://raw.githubusercontent.com/Iqbalftr/tv-app-license-control/main/playlist.m3u",
-    "epg_url": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz"
+    "global_playlist_url": "https:\/\/raw.githubusercontent.com\/Iqbalftr\/tv-app-license-control\/main\/playlist.m3u",
+    "epg_url": "https:\/\/epgshare01.online\/epgshare01\/epg_ripper_IN1.xml.gz,https:\/\/epgshare01.online\/epgshare01\/epg_ripper_BEIN1.xml.gz,https:\/\/epgshare01.online\/epgshare01\/epg_ripper_US_SPORTS1.xml.gz,https:\/\/epgshare01.online\/epgshare01\/epg_ripper_UK1.xml.gz"
   },
   "devices": {
     "b1138d1c356eb21a": {
-      "user_name": "Shajjad Hossain",
-      "device_type": "Android TV",
+      "name": "b1138d1c356eb21a",
       "email": "",
-      "status": "allowed",
-      "valid_until": "2026-12-31T23:59:59Z"
+      "authorized": true,
+      "valid_until": "2026-12-31T23:59:59Z",
+      "registered_at": ""
     },
     "b4bdbdf40df53e97": {
-      "user_name": "Rahat Hossain",
-      "device_type": "Mobile Phone (Android)",
+      "name": "b4bdbdf40df53e97",
       "email": "",
-      "status": "allowed",
-      "valid_until": "2030-12-31T23:59:59Z"
+      "authorized": true,
+      "valid_until": "2030-12-31T23:59:59Z",
+      "registered_at": ""
     },
     "56278cbf95024ff7": {
-      "user_name": "Android Studio",
-      "device_type": "Android TV",
+      "name": "56278cbf95024ff7",
       "email": "iqbalftr",
-      "status": "allowed",
-      "valid_until": "2030-12-31T23:59:59Z"
+      "authorized": true,
+      "valid_until": "2030-12-31T23:59:59Z",
+      "registered_at": ""
     },
     "0427bdd255974656": {
-      "user_name": "Tizen Emulator",
-      "device_type": "Smart TV (Samsung / LG)",
+      "name": "0427bdd255974656",
       "email": "iqbalfur",
-      "status": "allowed",
-      "valid_until": "2030-12-31T23:59:59Z"
+      "authorized": true,
+      "valid_until": "2030-12-31T23:59:59Z",
+      "registered_at": ""
     },
     "aa4b992121b82bdd": {
-      "user_name": "Smasung Smart TV",
-      "device_type": "Smart TV (Samsung / LG)",
+      "name": "aa4b992121b82bdd",
       "email": "iqbalftr@gmail.com",
-      "status": "allowed",
-      "valid_until": "2030-12-31T23:59:59Z"
-    },
-    "34b11b7033652c91": {
-      "user_name": "Android studio",
-      "device_type": "Android TV",
-      "email": "",
-      "status": "allowed",
-      "valid_until": "2030-12-31T23:59:59Z"
+      "authorized": true,
+      "valid_until": "2030-12-31T23:59:59Z",
+      "registered_at": ""
     },
     "2fe31aaa5ab622ec": {
-      "user_name": "Iqbal",
-      "device_type": "Mobile Phone (Android)",
+      "name": "2fe31aaa5ab622ec",
       "email": "iqbalftr",
-      "status": "allowed",
-      "valid_until": "2030-12-31T23:59:59Z"
+      "authorized": true,
+      "valid_until": "2030-12-31T23:59:59Z",
+      "registered_at": ""
     },
     "a55d832bc3db7d6a": {
-      "user_name": "Testing PC",
-      "device_type": "PC / Web Browser",
+      "name": "a55d832bc3db7d6a",
       "email": "iqbalftr@gmail.com",
-      "status": "allowed",
-      "valid_until": "2030-12-31T23:59:59Z"
+      "authorized": true,
+      "valid_until": "2030-12-31T23:59:59Z",
+      "registered_at": ""
+    },
+    "34b11b7033652c91": {
+      "name": "Android Studio ",
+      "email": "iqbalftr@gmail.com",
+      "authorized": true,
+      "valid_until": "2027-12-13T08:47:03Z",
+      "registered_at": "2026-12-13T08:47:03Z"
     }
   }
 }
