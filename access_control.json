@@ -10,7 +10,6 @@
       "name": "b1138d1c356eb21a",
       "email": "",
       "authorized": true,
-      "status": "allowed",
       "valid_until": "2026-12-31T23:59:59Z",
       "registered_at": ""
     },
@@ -18,7 +17,6 @@
       "name": "b4bdbdf40df53e97",
       "email": "",
       "authorized": true,
-      "status": "allowed",
       "valid_until": "2030-12-31T23:59:59Z",
       "registered_at": ""
     },
@@ -26,7 +24,6 @@
       "name": "56278cbf95024ff7",
       "email": "iqbalftr",
       "authorized": true,
-      "status": "allowed",
       "valid_until": "2030-12-31T23:59:59Z",
       "registered_at": ""
     },
@@ -34,7 +31,6 @@
       "name": "0427bdd255974656",
       "email": "iqbalfur",
       "authorized": true,
-      "status": "allowed",
       "valid_until": "2030-12-31T23:59:59Z",
       "registered_at": ""
     },
@@ -42,7 +38,6 @@
       "name": "aa4b992121b82bdd",
       "email": "iqbalftr@gmail.com",
       "authorized": true,
-      "status": "allowed",
       "valid_until": "",
       "registered_at": ""
     },
@@ -50,7 +45,6 @@
       "name": "2fe31aaa5ab622ec",
       "email": "iqbalftr",
       "authorized": true,
-      "status": "allowed",
       "valid_until": "2030-12-31T23:59:59Z",
       "registered_at": ""
     },
@@ -58,7 +52,6 @@
       "name": "a55d832bc3db7d6a",
       "email": "iqbalftr@gmail.com",
       "authorized": true,
-      "status": "allowed",
       "valid_until": "2030-12-31T23:59:59Z",
       "registered_at": ""
     },
@@ -66,7 +59,6 @@
       "name": "Android Studio ",
       "email": "iqbalftr@gmail.com",
       "authorized": true,
-      "status": "allowed",
       "valid_until": "2027-12-13T08:47:03Z",
       "registered_at": "2026-12-13T08:47:03Z"
     }
