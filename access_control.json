@@ -6,9 +6,9 @@
     "epg_url": "https:\/\/epgshare01.online\/epgshare01\/epg_ripper_IN1.xml.gz,https:\/\/epgshare01.online\/epgshare01\/epg_ripper_BEIN1.xml.gz,https:\/\/epgshare01.online\/epgshare01\/epg_ripper_US_SPORTS1.xml.gz,https:\/\/epgshare01.online\/epgshare01\/epg_ripper_UK1.xml.gz"
   },
   "devices": {
-    "b1138d1c356eb21a": {
-      "name": "b1138d1c356eb21a",
-      "email": "",
+    "0427bdd255974656": {
+      "name": "Aqual Play Emulator ",
+      "email": "iqbalftr@gmail.com",
       "authorized": true,
       "valid_until": "2026-12-31T23:59:59Z",
       "registered_at": ""
