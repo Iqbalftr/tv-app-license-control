@@ -33,6 +33,13 @@
       "authorized": true,
       "valid_until": "2027-12-15T08:46:05Z",
       "registered_at": "2026-12-15T08:46:05Z"
+    },
+    "64677c87ba689b60": {
+      "name": "Phone",
+      "email": "iqbalftr@gmail.com",
+      "authorized": true,
+      "valid_until": "",
+      "registered_at": "2026-12-15T08:53:13Z"
     }
   }
 }
