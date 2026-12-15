@@ -19,6 +19,13 @@
       "authorized": true,
       "valid_until": "2027-12-13T08:47:03Z",
       "registered_at": "2026-12-13T08:47:03Z"
+    },
+    "b1138d1c356eb21a": {
+      "name": "Shajjad TV",
+      "email": "",
+      "authorized": true,
+      "valid_until": "2027-12-15T08:42:09Z",
+      "registered_at": "2026-12-15T08:42:09Z"
     }
   }
 }
