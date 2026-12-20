@@ -47,6 +47,13 @@
       "authorized": true,
       "valid_until": "",
       "registered_at": "2026-12-15T15:11:39Z"
+    },
+    "b4bdbdf40df53e97": {
+      "name": "Rahat TV",
+      "email": "iqbalftr@gmail.com",
+      "authorized": true,
+      "valid_until": "2027-12-20T05:07:47Z",
+      "registered_at": "2026-12-20T05:07:47Z"
     }
   }
 }
